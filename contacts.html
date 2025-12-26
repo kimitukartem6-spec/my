@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Контакты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <header>
+    <h1>GridSite</h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="about.html">О компании</a>
+      <a href="services.html">Услуги</a>
+      <a class="active" href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+<img src="https://www.promowebcom.by/upload/medialibrary/yandex_google_maps/image13.jpg" alt="Контакты" style="width:100%; max-width:600px; display:block; margin:0 auto 20px auto; border-radius:10px;">
+  <main>
+    <section class="hero">
+      <h2>Свяжитесь с нами</h2>
+      <p>Заполните форму или используйте наши контакты для связи.</p>
+    </section>
+
+    <section class="cards" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+      
+      <div class="card">
+        <h3>📧 Email</h3>
+        <p>info@gridsite.kz</p>
+      </div>
+      <div class="card">
+        <h3>📍 Адрес</h3>
+        <p>г. Алматы, ул. Белинского, 346, офис 34</p>
+      </div>
+      <div class="card">
+        <h3>📞 Телефон</h3>
+        <p>+7 (700) 123-45-67</p>
+      </div>
+    </section>
+
+    <section style="margin-top:40px;">
+      <h2>Форма обратной связи</h2>
+      <form action="#" method="post" class="contact-form">
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Ваш email" required>
+
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="6" placeholder="Ваше сообщение" required></textarea>
+
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <aside>
+    <h3>Режим работы</h3>
+    <p>Пн-Пт: 9:00 — 18:00<br>Сб-Вс: выходной</p>
+  </aside>
+
+  <footer>
+    <p>📧 info@gridsite.kz</p>
+    <p>© 2025 Все права защищены</p>
+    <p><a href="#top">Наверх ↑</a></p>
+  </footer>
+
+</div>
+
+</body>
+</html>
